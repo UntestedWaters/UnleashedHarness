@@ -77,8 +77,9 @@ Download the `.apk` on your phone and open it. Android asks you to confirm the i
 
 ## Signing in
 
-- **Email and password.** Sign in, create an account (confirmed with an emailed code), or reset
-  a forgotten password.
+- **Email and password.** Sign in, or reset a forgotten password with an emailed code.
+- **New here?** Pick a plan at <https://unleashedapi.com/#pricing>, then sign in here with the
+  same email. Accounts are created at checkout, not in the app.
 - **Email me a code.** Type your email and enter the 8-character code it sends. Only type that
   code into this app; no website asks for it.
 - **Paste an API key** from your account page.
