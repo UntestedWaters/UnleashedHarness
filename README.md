@@ -3,8 +3,8 @@
 <h1 align="center">UnleashedHarness</h1>
 
 <p align="center">
-The desktop and Android chat app for <a href="https://unleashedapi.com">UnleashedAPI</a>: uncensored open-weight models,<br>
-in one small native program for Windows, macOS, Linux and Android.
+The desktop chat app for <a href="https://unleashedapi.com">UnleashedAPI</a>: uncensored open-weight models,<br>
+in one small native program for Windows, macOS and Linux. Android is coming soon.
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@ Open **[Releases](../../releases/latest)** and pick the file for your system:
 | Windows 11 on Arm | `UnleashedHarness-windows-arm64.exe` | Native Arm build, included when that build succeeds |
 | macOS 11 or later (Intel and Apple silicon) | `UnleashedHarness-macos-universal.zip` | Unzip, then allow it once ([see below](#macos-allow-it-once)) |
 | Linux x86_64 | `UnleashedHarness-linux-x86_64.tar.gz` | The program, a `.desktop` entry and an icon |
-| Android 8 or later (arm64, armv7) | `UnleashedHarness-android*.apk` | Install it by hand; allow "install unknown apps" for your browser or file manager |
+| Android 8 or later (arm64, armv7) | Coming soon | |
 
 Every release includes `SHA256SUMS.txt`. Check your download against it:
 
@@ -72,8 +72,8 @@ keeps them for the current session only.
 
 ### Android
 
-Download the `.apk` on your phone and open it. Android asks you to confirm the install.
-`-debug-signed` builds are test builds: uninstall one before installing a normal release.
+Coming soon. The Android app will ship as a signed `.apk` on this page once it is ready.
+The `-debug-signed` APKs on older releases (0.5.1 and earlier) are test builds only.
 
 ## Signing in
 
